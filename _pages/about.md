@@ -9,103 +9,110 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
-<span class='anchor' id='about-me'></span>
-
-I am currently an Associate Professor at Jiangsu Key Laboratory of Meteorological Observation and Information Processing, Nanjing University of Information Science and Technology (NUIST), Nanjing, China. 
-
-My research interests include:
-- Integrated sensing and communications (ISAC).
-- Low-altitude UAV synthetic aperture radar (SAR) imaging.
-- Beam management in vehicular networks.
-- Radar signal processing, clutter suppression, and target detection.
-
-# 🎓 Education
-- *2016.09 - 2022.03*, Shanghai Jiao Tong University (SJTU), Information and Communication Engineering, **Ph.D. Degree** (Supervisors: Prof. [Yirong Wu](https://people.ucas.ac.cn/~wyr) and Prof. [Zenghui Zhang](https://sais.sjtu.edu.cn/faculty/zhangzenghui.html)).
-- *2012.09 - 2016.07*, Northwestern Polytechnical University (NWPU), Communication Engineering, **B.Eng. Degree**.
-- *2021.05 - 2022.05*, Southern University of Science and Technology (SUSTech), Department of Electronic and Electrical Engineering, **Visiting Researcher** (Collaborators: Prof. [Fan Liu](https://radio.seu.edu.cn/2024/1225/c19937a515818/page.htm) and Prof. [Weijie Yuan](https://www.sustech.edu.cn/zh/faculties/weijieyuan.html)).
-
-# 📝 Publications 
-
-## 📄 Book Chapters
-1. **Du Zhen**, Liu Fan. Integrated Sensing and Communications for Emerging Applications in 6G Wireless Networks[M]. ***Fundamentals of 6G Communications and Networking***. Singapore: Springer Nature Singapore, 2023: 377-397. (<span style="color:red; font-weight:bold;">Invited</span>) [\[PDF\]](https://link.springer.com/chapter/10.1007/978-3-031-37920-8_14)
-2. Yuan Weijie, **Du Zhen**, Meng Xiao, et al. Integrated Sensing and Communication for Vehicular Networks[M]. ***Integrated Sensing and Communications***. Singapore: Springer Nature Singapore, 2023: 419-444. (<span style="color:red; font-weight:bold;">Invited</span>) [\[PDF\]](https://link.springer.com/chapter/10.1007/978-981-99-2501-8_15)
-
-## 📄 Journal Papers
-1. **Du Zhen**, Liu Fan, Jie Yang, et al. Integrating Low-Altitude SAR Imaging into UAV Data Backhaul. ***IEEE Journal on Selected Areas in Communications***, 2026. (**Accepted**)
-2. **Du Zhen**, Xu Jingjing, Xiong Yifeng, et al. Probabilistic Constellation Shaping for OFDM ISAC Signals Under Temporal-Frequency Filtering[J]. ***IEEE Transactions on Wireless Communications***, 2026, 25, 12914-12929. [\[PDF\]](https://ieeexplore.ieee.org/abstract/document/11391499)
-2. **Du Zhen**, Liu Fan, Li Yunxin, et al. Toward ISAC-Empowered Vehicular Networks: Framework, Advances, and Opportunities[J]. ***IEEE Wireless Communications Magazine***, 2025, 32(2): 222-229. (🔥 <span style="color:red; font-weight:bold;">IEEE WCM Popular Paper</span>) [\[PDF\]](https://ieeexplore.ieee.org/abstract/document/10944644)
-3. **Du Zhen**, Liu Fan, Xiong Yifeng, et al. Reshaping the ISAC Tradeoff Under OFDM Signaling: A Probabilistic Constellation Shaping Approach[J]. ***IEEE Transactions on Signal Processing***, 2024. (🔥 <span style="color:red; font-weight:bold;">IEEE TSP Popular Paper</span>) [\[PDF\]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10685511)
-4. **Du Zhen**, Liu Fan, Yuan Weijie, et al. Integrated sensing and communications for V2I networks: Dynamic predictive beamforming for extended vehicle targets[J]. ***IEEE Transactions on Wireless Communications***, 2023, 22(6): 3612-3627. (🔥 <span style="color:red; font-weight:bold;">IEEE TWC Popular Paper</span>) [\[PDF\]](https://ieeexplore.ieee.org/document/9947033)
-5. **Du Zhen**, Zhang Fuqiang, Zhang Zenghui, et al. Radar Detector in Uncoordinated Communication Interference Plus Partially Homogeneous Clutter[J]. ***IEEE Communications Letters***, 2021, 25(6): 1999-2003. [\[PDF\]](https://ieeexplore.ieee.org/document/9353553)
-6. **Du Zhen**, Zhang Zenghui, Yu Wenxian. A Multicarrier Phase-Coded Waveform Design Scheme for Joint Radar and Communication System[J]. ***Chinese Journal of Electronics***, 2021, 30(4): 769-780. [\[PDF\]](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/cje.2021.05.020)
-7. **Du Zhen**, Zhang Zenghui, Yu Wenxian. Distributed target detection in communication interference and noise using OFDM radar[J]. ***IEEE Communications Letters***, 2020, 25(2): 598-602. [\[PDF\]](https://ieeexplore.ieee.org/document/9205312)
-8. **Du Zhen**, Zhang Zenghui, Yu Wenxian. Information theoretic waveform design for OFDM radar‐communication coexistence in Gaussian mixture interference[J]. ***IET Radar, Sonar & Navigation***, 2019, 13(11): 2063-2070. [\[PDF\]](https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/iet-rsn.2019.0276)
-9. **Du Zhen**, Zhang Zenghui, Yu Wenxian. An adaptive OFDM detection strategy for range and Doppler spread targets in non-Gaussian clutter[J]. ***IEEE Access***, 2018, 6: 61223-61232. [\[PDF\]](https://ieeexplore.ieee.org/document/8492418)
-10. Li Yunxin, Liu Fan, **Du Zhen**, et al. Frame Structure and Protocol Design for Sensing-Assisted NR-V2X Communications[J]. ***IEEE Transactions on Mobile Computing***, 2024. [\[PDF\]](https://ieeexplore.ieee.org/document/10502156)
-11. Lu Shihang, Liu Fan, Xiong Yifeng, **Du Zhen**, et al. Sensing With Random Communication Signals[J]. ***IEEE Network***, 2025.10. [\[PDF\]](https://ieeexplore.ieee.org/document/10969844)
-12. Lu Qinghui, **Du Zhen**, Zhang Zenghui. OFDM Waveform Design with Subcarrier Interval Constraint for Narrowband Interference Suppression in ISAC Systems[J]. ***IEEE Communications Letters***, 2024, 28(7): 1554-1558. [\[PDF\]](https://ieeexplore.ieee.org/document/10522592)
-13. Zhang Zenghui, **Du Zhen**, Yu Wenxian. Mutual-information-based OFDM waveform design for integrated radar-communication system in Gaussian mixture clutter[J]. ***IEEE Sensors Letters***, 2019, 4(1): 1-4. [\[PDF\]](https://ieeexplore.ieee.org/document/8864020)
-14. Xu Yao, **Du Zhen**, Yuan Weijie, et al. Performance of OTFS-NOMA Scheme for Coordinated Direct and Relay Transmission Networks in High-Mobility Scenarios[J]. ***IEEE Wireless Communications Letters***, 2023, 12(12): 2268-2272. [\[PDF\]](https://ieeexplore.ieee.org/document/10261239)
-15. 李韫鑫, 刘凡, **杜振**, 袁伟杰. 面向5G NR车联网的感知辅助通信低开销传输技术. 移动通信, 2023. [\[PDF\]](https://kns.cnki.net/kcms2/article/abstract?v=_Mh_dvKLMRvQwYCdSPnLQg-C3WhxJLr2ndCIOReHka13riKyvPsd1IwPo57LbTDt5wKJHrX5YqtBq8YfRUoxpoPSGRoY9MpDK_tI40ZMUD-8TF2XvXqdOTDZtExjzal6NAV1f4z4Y79SMOHGOMFZKBJKd1MKvFQIWn5J7mMc3ssBVq1Cam1A2Q==&uniplatform=NZKPT&language=CHS)
-
-## 📄 Conference Papers
-1. **Du Zhen**, Liu Fan, Xiong Yifeng, et al. Probabilistic constellation shaping for OFDM-based ISAC signaling[C]. ***IEEE Global Communications Conference Workshops (GLOBECOM Workshops)***, Kuala Lumpur, Malaysia, Dec 2023. [\[PDF\]](https://ieeexplore.ieee.org/document/10465080)
-2. **Du Zhen**, Liu Fan, Zhang Zenghui. Sensing-assisted beam tracking in V2I networks: Extended target case[C]. ***IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)***. IEEE, 2022: 8727-8731. (<span style="color:red; font-weight:bold;">Invited</span>) [\[PDF\]](https://ieeexplore.ieee.org/document/9747255)
-3. Xu Jingjing, **Du Zhen**, Wang Jie, Xu Yao. An Experimental Validation of ISAC With Probabilistic Constellation Shaping Under OFDM Signaling[C]. ***IEEE International Conference on Unmanned Systems***. IEEE, 2024. [\[PDF\]](https://ieeexplore.ieee.org/document/10840131)
-4. Xu Yao, Jia Shaobo, Zhang Di, Liu Lilan, Zhang Zhizhong, **Du Zhen**. Spectral Efficiency of D2D-Enabled Cellular CDRT Systems Leveraging Backscatter NOMA[C]. ***IEEE Globecom Workshops (GC Wkshps)***. IEEE, 2023: 274-279. [\[PDF\]](https://ieeexplore.ieee.org/document/10464851)
-5. Lu Shihang, Meng Xiao, **Du Zhen**, et al. On the performance gain of integrated sensing and communications: A subspace correlation perspective[C]. ***IEEE International Conference on Communications (ICC)***. IEEE, 2023: 2735-2740. [\[PDF\]](https://ieeexplore.ieee.org/document/10279428)
-6. Li Yunxin, Liu Fan, **Du Zhen**, et al. ISAC-Enabled V2I Networks Based on 5G NR: How Much Can the Overhead Be Reduced?[C]. ***IEEE International Conference on Communications Workshops (ICC Workshops)***. IEEE, 2023: 691-696. [\[PDF\]](https://ieeexplore.ieee.org/document/10283528)
-7. Liu Yu, **Du Zhen**, Zhang Fuqiang, et al. Implementation of Radar-Communication System based on GNU-Radio and USRP[C]. ***Computing, Communications and IoT Applications (ComComAp)***. IEEE, 2019: 417-421. [\[PDF\]](https://ieeexplore.ieee.org/document/9018715)
-
-# 💼 Professional Service
-
-### Professional Memberships
-- Member of IEEE, CIE
-- Young Editorial Board Member of [*Radar Science and Technology*](http://radarst.ijournal.cn/ldkxyjs/ch/index.aspx) (in Chinese)
-- Young Editorial Board Member of [*Modern Radar*](http://xdld.xml-journal.net/) (in Chinese)
-
-### Reviewer for Journals
-- IEEE Transactions on Signal Processing (TSP)
-- IEEE Journal on Selected Areas in Communications (JSAC)
-- IEEE Transactions on Wireless Communications (TWC)
-- IEEE Transactions on Communications (TCOM)
-- IEEE Wireless Communications Magazine (WCM)
-- IEEE Communications Magazine (COMMAG)
-- IEEE Journal of Selected Topics in Signal Processing (JSTSP)
-- IEEE Transactions on Vehicular Technology (TVT)
-- IEEE Transactions on Green Communications and Networking (TGCN)
-- IEEE Open Journal of the Communications Society (OJCOMS)
-- IEEE Signal Processing Letters (SPL)
-- IEEE Wireless Communications Letters (WCL)
-- IEEE Communications Letters (COMML)
-- IET Radar, Sonar & Navigation (RSN)
-- China Communications
-- Science China Information Sciences
-- 雷达学报
-
-### Reviewer and TPC Member for Conferences
-- ACM MobiCom Workshop on Integrated Sensing and Communication Systems
-- IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
-- IEEE Global Communications Conference (GLOBECOM)
-- IEEE International Conference on Communications (ICC)
-- IEEE Wireless Communications & Networking Conference (WCNC)
-- IEEE/CIC International Conference on Communications in China (ICCC)
-- IEEE Vehicular Technology Conference (VTC)
-- IEEE International Symposium on Joint Communications & Sensing (JC&S)
-- IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
-
-<!-- 
-## 🚩 Visitor Flags
-<div align="center">
-  <a href="https://info.flagcounter.com/vtj5">
-    <img src="https://s11.flagcounter.com/count2/vtj5/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_30/viewers_0/labels_1/pageviews_1/flags_1/" alt="Flag Counter" border="0">
-  </a>
-</div> 
--->
+<style>
+.ah {--ah-accent:#24638a;--ah-line:rgba(127,127,127,.25);--ah-soft:rgba(78,133,167,.07);font-size:.94em;line-height:1.65;overflow-wrap:anywhere}
+.ah *{box-sizing:border-box}.ah h2{font-size:1.45em;margin:2.2rem 0 1rem;border-bottom:1px solid var(--ah-line);padding-bottom:.5rem}.ah h3{font-size:1.02em;margin:.3rem 0}.ah p{margin:.5rem 0}.ah a{color:var(--ah-accent)}.ah section{scroll-margin-top:90px}.ah-hero{padding:1.4rem;border:1px solid var(--ah-line);border-left:4px solid var(--ah-accent);border-radius:10px;background:var(--ah-soft)}.ah-kicker{font-size:.76em;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ah-accent)}.ah-hero h1{font-size:2em;margin:.25rem 0;line-height:1.2}.ah-nav,.ah-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.ah-nav a,.ah-link,.ah-btn{display:inline-block;border:1px solid var(--ah-line);border-radius:6px;padding:.25rem .6rem;text-decoration:none;font-size:.85em}.ah-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.ah-card{border:1px solid var(--ah-line);border-radius:8px;padding:1rem;background:var(--ah-soft)}.ah-card p{font-size:.9em}.ah-tag{display:inline-block;font-size:.73em;font-weight:600;background:var(--ah-soft);border:1px solid var(--ah-line);color:var(--ah-accent);border-radius:4px;padding:.05rem .4rem;margin:.2rem .2rem .2rem 0}.ah-paper{padding:.9rem 0;border-bottom:1px solid var(--ah-line)}.ah-paper-title{font-weight:650;font-size:1.03em;line-height:1.45}.ah-meta{font-size:.87em;opacity:.85;margin:.25rem 0}.ah-controls input,.ah-controls select{width:auto;max-width:100%;min-height:40px;margin:0;padding:.5rem;border:1px solid var(--ah-line);border-radius:6px;background:transparent;color:inherit;font:inherit}.ah-controls input{flex:1;min-width:150px}.ah details{margin:.8rem 0;border:1px solid var(--ah-line);border-radius:7px;padding:.7rem 1rem}.ah summary{cursor:pointer;font-weight:600}.ah details ul{margin:.7rem 0}.ah [hidden]{display:none!important}.ah a:focus-visible,.ah input:focus-visible,.ah select:focus-visible,.ah summary:focus-visible{outline:2px solid var(--ah-accent);outline-offset:3px}.ah-time{border-left:2px solid var(--ah-line);padding:0 0 .9rem 1rem;margin-left:.3rem}.ah-time small{opacity:.75}.ah-time p{margin:.15rem 0}.ah-muted{font-size:.85em;opacity:.75}@media(max-width:600px){.ah-grid{grid-template-columns:1fr}.ah-hero{padding:1rem}.ah-hero h1{font-size:1.65em}}@media(prefers-color-scheme:dark){.ah{--ah-accent:#86bde0}}html[data-theme="dark"] .ah,body.dark .ah{--ah-accent:#86bde0}
+</style>
+<div class="ah" markdown="0">
+<section id="about-me" class="ah-hero">
+<div class="ah-kicker">Academic homepage · NUIST</div>
+<h1>Zhen Du (杜振)</h1>
+<p><strong>Associate Professor</strong></p>
+<p>Jiangsu Key Laboratory of Meteorological Observation and Information Processing<br>Nanjing University of Information Science and Technology (NUIST), China</p>
+<p>My research focuses on integrated sensing and communications, radar signal processing, and their applications to low-altitude UAVs and vehicular networks.</p>
+<a class="ah-link" href="https://faculty.nuist.edu.cn/duzhen/zh_CN/index.htm">Chinese homepage ↗</a>
+</section>
+<nav class="ah-nav" aria-label="Homepage sections"><a href="#research">Research</a><a href="#selected-publications">Selected papers</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#professional-service">Service</a></nav>
+<section id="research"><h2>Research Interests</h2><div class="ah-grid">
+<div class="ah-card"><h3>Integrated Sensing and Communications</h3><p>OFDM sensing, waveform design, constellation shaping and sensing–communication trade-offs.</p></div>
+<div class="ah-card"><h3>Low-Altitude UAV SAR Imaging</h3><p>Data-aided SAR imaging and integration of imaging with UAV communication links.</p></div>
+<div class="ah-card"><h3>Vehicular Networks</h3><p>Sensing-assisted beam management, predictive beamforming and extended-target tracking.</p></div>
+<div class="ah-card"><h3>Radar Signal Processing</h3><p>Clutter and interference suppression, adaptive detection and radar waveform design.</p></div>
+</div></section>
+<section id="selected-publications"><h2>Selected Publications</h2><div class="ah-grid">
+<div class="ah-card"><div class="ah-kicker">2026 · JSAC</div><h3>Integrating Low-Altitude SAR Imaging into UAV Data Backhaul</h3><p class="ah-meta"><em>IEEE Journal on Selected Areas in Communications</em>, 2026. <span class="ah-tag">Accepted</span></p></div>
+<div class="ah-card"><div class="ah-kicker">2026 · TWC</div><h3>Probabilistic Constellation Shaping for OFDM ISAC Signals Under Temporal-Frequency Filtering[J]</h3><p class="ah-meta"><em>IEEE Transactions on Wireless Communications</em>, 2026, 25, 12914-12929. <a class="ah-link" href="https://ieeexplore.ieee.org/abstract/document/11391499" target="_blank" rel="noopener noreferrer">Paper ↗</a></p></div>
+<div class="ah-card"><div class="ah-kicker">2025 · WCM</div><h3>Toward ISAC-Empowered Vehicular Networks: Framework, Advances, and Opportunities[J]</h3><p class="ah-meta"><em>IEEE Wireless Communications Magazine</em>, 2025, 32(2): 222-229. <span class="ah-tag">IEEE WCM Popular Paper</span> <a class="ah-link" href="https://ieeexplore.ieee.org/abstract/document/10944644" target="_blank" rel="noopener noreferrer">Paper ↗</a></p></div>
+<div class="ah-card"><div class="ah-kicker">2024 · TSP</div><h3>Reshaping the ISAC Tradeoff Under OFDM Signaling: A Probabilistic Constellation Shaping Approach[J]</h3><p class="ah-meta"><em>IEEE Transactions on Signal Processing</em>, 2024. <span class="ah-tag">IEEE TSP Popular Paper</span> <a class="ah-link" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10685511" target="_blank" rel="noopener noreferrer">Paper ↗</a></p></div>
+<div class="ah-card"><div class="ah-kicker">2023 · TWC</div><h3>Integrated sensing and communications for V2I networks: Dynamic predictive beamforming for extended vehicle targets[J]</h3><p class="ah-meta"><em>IEEE Transactions on Wireless Communications</em>, 2023, 22(6): 3612-3627. <span class="ah-tag">IEEE TWC Popular Paper</span> <a class="ah-link" href="https://ieeexplore.ieee.org/document/9947033" target="_blank" rel="noopener noreferrer">Paper ↗</a></p></div>
+</div></section><section id="publications"><h2>Publications</h2>
+<div class="ah-controls" id="ah-filters" hidden><input id="ah-search" type="search" aria-label="Search publications" placeholder="Search titles, authors, venues…"><select id="ah-type" aria-label="Publication type"><option value="all">All types</option><option>Journal Papers</option><option>Conference Papers</option><option>Book Chapters</option></select><select id="ah-year" aria-label="Publication year"><option value="all">All years</option>
+<option>2026</option>
+<option>2025</option>
+<option>2024</option>
+<option>2023</option>
+<option>2022</option>
+<option>2021</option>
+<option>2020</option>
+<option>2019</option>
+<option>2018</option>
+</select></div><p id="ah-count" class="ah-muted" aria-live="polite"></p><div id="ah-papers">
+<article class="ah-paper" data-type="Journal Papers" data-year="2026"><span class="ah-tag">2026 · Journal</span><div class="ah-paper-title">Integrating Low-Altitude SAR Imaging into UAV Data Backhaul</div><div class="ah-meta"><strong>Du Zhen</strong>, Liu Fan, Jie Yang, et al</div><div class="ah-meta"><em>IEEE Journal on Selected Areas in Communications</em>, 2026. <span class="ah-tag">Accepted</span></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2026"><span class="ah-tag">2026 · Journal</span><div class="ah-paper-title">Probabilistic Constellation Shaping for OFDM ISAC Signals Under Temporal-Frequency Filtering[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Xu Jingjing, Xiong Yifeng, et al</div><div class="ah-meta"><em>IEEE Transactions on Wireless Communications</em>, 2026, 25, 12914-12929. <a class="ah-link" href="https://ieeexplore.ieee.org/abstract/document/11391499" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2025"><span class="ah-tag">2025 · Journal</span><div class="ah-paper-title">Toward ISAC-Empowered Vehicular Networks: Framework, Advances, and Opportunities[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Liu Fan, Li Yunxin, et al</div><div class="ah-meta"><em>IEEE Wireless Communications Magazine</em>, 2025, 32(2): 222-229. <span class="ah-tag">IEEE WCM Popular Paper</span> <a class="ah-link" href="https://ieeexplore.ieee.org/abstract/document/10944644" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2025"><span class="ah-tag">2025 · Journal</span><div class="ah-paper-title">Sensing With Random Communication Signals[J]</div><div class="ah-meta">Lu Shihang, Liu Fan, Xiong Yifeng, <strong>Du Zhen</strong>, et al</div><div class="ah-meta"><em>IEEE Network</em>, 2025.10. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10969844" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2024"><span class="ah-tag">2024 · Journal</span><div class="ah-paper-title">Reshaping the ISAC Tradeoff Under OFDM Signaling: A Probabilistic Constellation Shaping Approach[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Liu Fan, Xiong Yifeng, et al</div><div class="ah-meta"><em>IEEE Transactions on Signal Processing</em>, 2024. <span class="ah-tag">IEEE TSP Popular Paper</span> <a class="ah-link" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10685511" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2024"><span class="ah-tag">2024 · Journal</span><div class="ah-paper-title">Frame Structure and Protocol Design for Sensing-Assisted NR-V2X Communications[J]</div><div class="ah-meta">Li Yunxin, Liu Fan, <strong>Du Zhen</strong>, et al</div><div class="ah-meta"><em>IEEE Transactions on Mobile Computing</em>, 2024. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10502156" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2024"><span class="ah-tag">2024 · Journal</span><div class="ah-paper-title">OFDM Waveform Design with Subcarrier Interval Constraint for Narrowband Interference Suppression in ISAC Systems[J]</div><div class="ah-meta">Lu Qinghui, <strong>Du Zhen</strong>, Zhang Zenghui</div><div class="ah-meta"><em>IEEE Communications Letters</em>, 2024, 28(7): 1554-1558. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10522592" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Conference Papers" data-year="2024"><span class="ah-tag">2024 · Conference</span><div class="ah-paper-title">An Experimental Validation of ISAC With Probabilistic Constellation Shaping Under OFDM Signaling[C]</div><div class="ah-meta">Xu Jingjing, <strong>Du Zhen</strong>, Wang Jie, Xu Yao</div><div class="ah-meta"><em>IEEE International Conference on Unmanned Systems</em>. IEEE, 2024. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10840131" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2023"><span class="ah-tag">2023 · Journal</span><div class="ah-paper-title">Integrated sensing and communications for V2I networks: Dynamic predictive beamforming for extended vehicle targets[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Liu Fan, Yuan Weijie, et al</div><div class="ah-meta"><em>IEEE Transactions on Wireless Communications</em>, 2023, 22(6): 3612-3627. <span class="ah-tag">IEEE TWC Popular Paper</span> <a class="ah-link" href="https://ieeexplore.ieee.org/document/9947033" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2023"><span class="ah-tag">2023 · Journal</span><div class="ah-paper-title">Performance of OTFS-NOMA Scheme for Coordinated Direct and Relay Transmission Networks in High-Mobility Scenarios[J]</div><div class="ah-meta">Xu Yao, <strong>Du Zhen</strong>, Yuan Weijie, et al</div><div class="ah-meta"><em>IEEE Wireless Communications Letters</em>, 2023, 12(12): 2268-2272. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10261239" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2023"><span class="ah-tag">2023 · Journal</span><div class="ah-paper-title">面向5G NR车联网的感知辅助通信低开销传输技术</div><div class="ah-meta">李韫鑫, 刘凡, <strong>杜振</strong>, 袁伟杰</div><div class="ah-meta">移动通信, 2023. <a class="ah-link" href="https://kns.cnki.net/kcms2/article/abstract?v=_Mh_dvKLMRvQwYCdSPnLQg-C3WhxJLr2ndCIOReHka13riKyvPsd1IwPo57LbTDt5wKJHrX5YqtBq8YfRUoxpoPSGRoY9MpDK_tI40ZMUD-8TF2XvXqdOTDZtExjzal6NAV1f4z4Y79SMOHGOMFZKBJKd1MKvFQIWn5J7mMc3ssBVq1Cam1A2Q==&uniplatform=NZKPT&language=CHS" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Book Chapters" data-year="2023"><span class="ah-tag">2023 · Book chapter</span><div class="ah-paper-title">Integrated Sensing and Communications for Emerging Applications in 6G Wireless Networks[M]</div><div class="ah-meta"><strong>Du Zhen</strong>, Liu Fan</div><div class="ah-meta"><em>Fundamentals of 6G Communications and Networking</em>. Singapore: Springer Nature Singapore, 2023: 377-397. <span class="ah-tag">Invited</span> <a class="ah-link" href="https://link.springer.com/chapter/10.1007/978-3-031-37920-8_14" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Conference Papers" data-year="2023"><span class="ah-tag">2023 · Conference</span><div class="ah-paper-title">Probabilistic constellation shaping for OFDM-based ISAC signaling[C]</div><div class="ah-meta"><strong>Du Zhen</strong>, Liu Fan, Xiong Yifeng, et al</div><div class="ah-meta"><em>IEEE Global Communications Conference Workshops (GLOBECOM Workshops)</em>, Kuala Lumpur, Malaysia, Dec 2023. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10465080" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Book Chapters" data-year="2023"><span class="ah-tag">2023 · Book chapter</span><div class="ah-paper-title">Integrated Sensing and Communication for Vehicular Networks[M]</div><div class="ah-meta">Yuan Weijie, <strong>Du Zhen</strong>, Meng Xiao, et al</div><div class="ah-meta"><em>Integrated Sensing and Communications</em>. Singapore: Springer Nature Singapore, 2023: 419-444. <span class="ah-tag">Invited</span> <a class="ah-link" href="https://link.springer.com/chapter/10.1007/978-981-99-2501-8_15" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Conference Papers" data-year="2023"><span class="ah-tag">2023 · Conference</span><div class="ah-paper-title">Spectral Efficiency of D2D-Enabled Cellular CDRT Systems Leveraging Backscatter NOMA[C]</div><div class="ah-meta">Xu Yao, Jia Shaobo, Zhang Di, Liu Lilan, Zhang Zhizhong, <strong>Du Zhen</strong></div><div class="ah-meta"><em>IEEE Globecom Workshops (GC Wkshps)</em>. IEEE, 2023: 274-279. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10464851" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Conference Papers" data-year="2023"><span class="ah-tag">2023 · Conference</span><div class="ah-paper-title">On the performance gain of integrated sensing and communications: A subspace correlation perspective[C]</div><div class="ah-meta">Lu Shihang, Meng Xiao, <strong>Du Zhen</strong>, et al</div><div class="ah-meta"><em>IEEE International Conference on Communications (ICC)</em>. IEEE, 2023: 2735-2740. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10279428" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Conference Papers" data-year="2023"><span class="ah-tag">2023 · Conference</span><div class="ah-paper-title">ISAC-Enabled V2I Networks Based on 5G NR: How Much Can the Overhead Be Reduced?[C]</div><div class="ah-meta">Li Yunxin, Liu Fan, <strong>Du Zhen</strong>, et al</div><div class="ah-meta"><em>IEEE International Conference on Communications Workshops (ICC Workshops)</em>. IEEE, 2023: 691-696. <a class="ah-link" href="https://ieeexplore.ieee.org/document/10283528" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Conference Papers" data-year="2022"><span class="ah-tag">2022 · Conference</span><div class="ah-paper-title">Sensing-assisted beam tracking in V2I networks: Extended target case[C]</div><div class="ah-meta"><strong>Du Zhen</strong>, Liu Fan, Zhang Zenghui</div><div class="ah-meta"><em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>. IEEE, 2022: 8727-8731. <span class="ah-tag">Invited</span> <a class="ah-link" href="https://ieeexplore.ieee.org/document/9747255" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2021"><span class="ah-tag">2021 · Journal</span><div class="ah-paper-title">Radar Detector in Uncoordinated Communication Interference Plus Partially Homogeneous Clutter[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Zhang Fuqiang, Zhang Zenghui, et al</div><div class="ah-meta"><em>IEEE Communications Letters</em>, 2021, 25(6): 1999-2003. <a class="ah-link" href="https://ieeexplore.ieee.org/document/9353553" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2021"><span class="ah-tag">2021 · Journal</span><div class="ah-paper-title">A Multicarrier Phase-Coded Waveform Design Scheme for Joint Radar and Communication System[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Zhang Zenghui, Yu Wenxian</div><div class="ah-meta"><em>Chinese Journal of Electronics</em>, 2021, 30(4): 769-780. <a class="ah-link" href="https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/cje.2021.05.020" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2020"><span class="ah-tag">2020 · Journal</span><div class="ah-paper-title">Distributed target detection in communication interference and noise using OFDM radar[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Zhang Zenghui, Yu Wenxian</div><div class="ah-meta"><em>IEEE Communications Letters</em>, 2020, 25(2): 598-602. <a class="ah-link" href="https://ieeexplore.ieee.org/document/9205312" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2019"><span class="ah-tag">2019 · Journal</span><div class="ah-paper-title">Information theoretic waveform design for OFDM radar‐communication coexistence in Gaussian mixture interference[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Zhang Zenghui, Yu Wenxian</div><div class="ah-meta"><em>IET Radar, Sonar & Navigation</em>, 2019, 13(11): 2063-2070. <a class="ah-link" href="https://ietresearch.onlinelibrary.wiley.com/doi/epdf/10.1049/iet-rsn.2019.0276" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2019"><span class="ah-tag">2019 · Journal</span><div class="ah-paper-title">Mutual-information-based OFDM waveform design for integrated radar-communication system in Gaussian mixture clutter[J]</div><div class="ah-meta">Zhang Zenghui, <strong>Du Zhen</strong>, Yu Wenxian</div><div class="ah-meta"><em>IEEE Sensors Letters</em>, 2019, 4(1): 1-4. <a class="ah-link" href="https://ieeexplore.ieee.org/document/8864020" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Conference Papers" data-year="2019"><span class="ah-tag">2019 · Conference</span><div class="ah-paper-title">Implementation of Radar-Communication System based on GNU-Radio and USRP[C]</div><div class="ah-meta">Liu Yu, <strong>Du Zhen</strong>, Zhang Fuqiang, et al</div><div class="ah-meta"><em>Computing, Communications and IoT Applications (ComComAp)</em>. IEEE, 2019: 417-421. <a class="ah-link" href="https://ieeexplore.ieee.org/document/9018715" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+<article class="ah-paper" data-type="Journal Papers" data-year="2018"><span class="ah-tag">2018 · Journal</span><div class="ah-paper-title">An adaptive OFDM detection strategy for range and Doppler spread targets in non-Gaussian clutter[J]</div><div class="ah-meta"><strong>Du Zhen</strong>, Zhang Zenghui, Yu Wenxian</div><div class="ah-meta"><em>IEEE Access</em>, 2018, 6: 61223-61232. <a class="ah-link" href="https://ieeexplore.ieee.org/document/8492418" target="_blank" rel="noopener noreferrer">Paper ↗</a></div></article>
+</div></section><section id="education"><h2>Education &amp; Academic Experience</h2>
+<div class="ah-time"><small>2016.09 - 2022.03</small><p>, Shanghai Jiao Tong University (SJTU), Information and Communication Engineering, <strong>Ph.D. Degree</strong> (Supervisors: Prof. <a href="https://people.ucas.ac.cn/~wyr">Yirong Wu</a> and Prof. <a href="https://sais.sjtu.edu.cn/faculty/zhangzenghui.html">Zenghui Zhang</a>).</p></div>
+<div class="ah-time"><small>2012.09 - 2016.07</small><p>, Northwestern Polytechnical University (NWPU), Communication Engineering, <strong>B.Eng. Degree</strong>.</p></div>
+<div class="ah-time"><small>2021.05 - 2022.05</small><p>, Southern University of Science and Technology (SUSTech), Department of Electronic and Electrical Engineering, <strong>Visiting Researcher</strong> (Collaborators: Prof. <a href="https://radio.seu.edu.cn/2024/1225/c19937a515818/page.htm">Fan Liu</a> and Prof. <a href="https://www.sustech.edu.cn/zh/faculties/weijieyuan.html">Weijie Yuan</a>).</p></div>
+</section><section id="professional-service"><h2>Professional Service</h2>
+<details open><summary>Professional Memberships</summary><ul>
+<li>Member of IEEE, CIE</li>
+<li>Young Editorial Board Member of <a href="http://radarst.ijournal.cn/ldkxyjs/ch/index.aspx"><em>Radar Science and Technology</em></a> (in Chinese)</li>
+<li>Young Editorial Board Member of <a href="http://xdld.xml-journal.net/"><em>Modern Radar</em></a> (in Chinese)</li>
+</ul></details>
+<details><summary>Reviewer for Journals</summary><ul>
+<li>IEEE Transactions on Signal Processing (TSP)</li>
+<li>IEEE Journal on Selected Areas in Communications (JSAC)</li>
+<li>IEEE Transactions on Wireless Communications (TWC)</li>
+<li>IEEE Transactions on Communications (TCOM)</li>
+<li>IEEE Wireless Communications Magazine (WCM)</li>
+<li>IEEE Communications Magazine (COMMAG)</li>
+<li>IEEE Journal of Selected Topics in Signal Processing (JSTSP)</li>
+<li>IEEE Transactions on Vehicular Technology (TVT)</li>
+<li>IEEE Transactions on Green Communications and Networking (TGCN)</li>
+<li>IEEE Open Journal of the Communications Society (OJCOMS)</li>
+<li>IEEE Signal Processing Letters (SPL)</li>
+<li>IEEE Wireless Communications Letters (WCL)</li>
+<li>IEEE Communications Letters (COMML)</li>
+<li>IET Radar, Sonar & Navigation (RSN)</li>
+<li>China Communications</li>
+<li>Science China Information Sciences</li>
+<li>雷达学报</li>
+</ul></details>
+<details><summary>Reviewer and TPC Member for Conferences</summary><ul>
+<li>ACM MobiCom Workshop on Integrated Sensing and Communication Systems</li>
+<li>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</li>
+<li>IEEE Global Communications Conference (GLOBECOM)</li>
+<li>IEEE International Conference on Communications (ICC)</li>
+<li>IEEE Wireless Communications & Networking Conference (WCNC)</li>
+<li>IEEE/CIC International Conference on Communications in China (ICCC)</li>
+<li>IEEE Vehicular Technology Conference (VTC)</li>
+<li>IEEE International Symposium on Joint Communications & Sensing (JC&S)</li>
+<li>IEEE International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)</li>
+</ul></details>
+</section></div>
+<script>
+(function(){var filters=document.getElementById('ah-filters');if(!filters)return;var search=document.getElementById('ah-search'),type=document.getElementById('ah-type'),year=document.getElementById('ah-year'),count=document.getElementById('ah-count'),papers=Array.from(document.querySelectorAll('#ah-papers .ah-paper'));function update(){var words=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean),n=0;papers.forEach(function(p){var text=p.textContent.toLowerCase();var match=words.every(function(w){return text.includes(w)})&&(type.value==='all'||p.dataset.type===type.value)&&(year.value==='all'||p.dataset.year===year.value);p.hidden=!match;if(match)n++});count.textContent=n+' of '+papers.length+' publications'+(n===0?' — No matching results.':'');}search.addEventListener('input',update);type.addEventListener('change',update);year.addEventListener('change',update);filters.hidden=false;update();})();
+</script>
